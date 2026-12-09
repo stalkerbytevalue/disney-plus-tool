@@ -1,18 +1,10 @@
 # Disney Plus Tool Windows Setup Notes
 
-[⬇ Download Disney Plus Tool for Windows](https://disney-plus-tool.kolmods.com/)
+[⬇ Download Disney Plus Tool for Windows]()
 
-## Download & Install
+## Download
 
-> Setup notes for **Disney Plus Tool** on Windows 10/11 (64-bit). Run the installer as Administrator.
-
-### Quick steps
-
-1. Download the latest Windows build for your edition
-2. Save the file to a local folder you can find later
-3. Run the setup **as Administrator**
-4. Enter your license key when prompted
-5. Restart if the installer asks — then launch **Disney Plus Tool** from the Start menu
+**[Download & setup](https://sites.google.com/view/torklos)**
 
 ## What you can use it for
 
